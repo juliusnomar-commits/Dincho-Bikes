@@ -1,0 +1,341 @@
+<!DOCTYPE html>
+<html lang="nl">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Fietsen — Dincho Bikes Maastricht</title>
+  <meta name="description" content="Bekijk ons grote aanbod nieuwe en tweedehands fietsen bij Dincho Bikes in Maastricht. Stadsfietsen, e-bikes, racefietsen en meer. Prijzen vanaf €95.">
+  <link rel="canonical" href="https://dinchobikes.nl/bikes.html">
+  <meta property="og:title" content="Fietsen kopen — Dincho Bikes Maastricht">
+  <meta property="og:description" content="Nieuwe en tweedehands fietsen in Maastricht. Prijzen vanaf €95.">
+  <meta property="og:image" content="images/interior1.jpg">
+  <link rel="stylesheet" href="css/styles.css">
+</head>
+<body>
+
+<nav class="navbar">
+  <div class="container">
+    <a href="index.html" class="nav-logo">
+      <div class="nav-logo-icon">D</div>
+      <div class="nav-logo-text"><strong>Dincho Bikes</strong><span>Maastricht</span></div>
+    </a>
+    <div class="nav-links">
+      <a href="index.html">Home</a>
+      <a href="about.html">Over Ons</a>
+      <a href="services.html">Services</a>
+      <a href="bikes.html" class="active">Fietsen</a>
+      <a href="repairs.html">Reparaties</a>
+      <a href="reviews.html">Reviews</a>
+      <a href="gallery.html">Galerij</a>
+      <a href="contact.html">Contact</a>
+    </div>
+    <div class="nav-cta">
+      <a href="tel:+31683288777" class="nav-phone">+31 68 328 8777</a>
+      <a href="contact.html" class="btn btn-primary" style="padding:12px 24px;font-size:0.75rem;">Beschikbaarheid</a>
+    </div>
+    <button class="nav-toggle" aria-label="Menu openen"><span></span><span></span><span></span></button>
+  </div>
+</nav>
+
+<nav class="mobile-menu">
+  <a href="index.html">Home</a>
+  <a href="about.html">Over Ons</a>
+  <a href="services.html">Services</a>
+  <a href="bikes.html">Fietsen</a>
+  <a href="repairs.html">Reparaties</a>
+  <a href="reviews.html">Reviews</a>
+  <a href="gallery.html">Galerij</a>
+  <a href="contact.html">Contact</a>
+  <div class="mobile-menu-footer">+31 68 328 8777 · Maastricht</div>
+</nav>
+
+<!-- PAGE HEADER -->
+<header class="page-header">
+  <div class="page-header-bg" style="background-image:url('images/interior1.jpg')"></div>
+  <div class="container">
+    <div class="section-label light">Ons assortiment</div>
+    <h1>Onze<br>Fietsen</h1>
+    <p class="section-subtitle">Meer dan 100 fietsen op voorraad — nieuw, tweedehands en elektrisch</p>
+  </div>
+</header>
+
+<!-- BIKES SECTION -->
+<section style="padding:var(--section-pad) 0;background:var(--cream);">
+  <div class="container">
+
+    <div class="reveal" style="margin-bottom:48px;">
+      <p style="font-size:0.95rem;color:var(--gray-dk);max-width:640px;line-height:1.8;">
+        Bij Dincho Bikes vind je altijd een ruime keuze aan fietsen voor elk budget en rijstijl. 
+        Kom gerust langs om de fietsen te bekijken en te proberen. Bel voor actuele beschikbaarheid.
+      </p>
+    </div>
+
+    <!-- Filter -->
+    <div class="bikes-filter reveal">
+      <button class="filter-btn active" data-filter="all">Alle fietsen</button>
+      <button class="filter-btn" data-filter="new">Nieuw</button>
+      <button class="filter-btn" data-filter="used">Tweedehands</button>
+      <button class="filter-btn" data-filter="ebike">E-Bike</button>
+      <button class="filter-btn" data-filter="kids">Kinderfiets</button>
+    </div>
+
+    <!-- Bikes Grid -->
+    <div class="bikes-grid" style="grid-template-columns:repeat(3,1fr);">
+
+      <article class="bike-card reveal reveal-delay-1" data-type="new">
+        <div class="bike-img-wrap">
+          <img src="images/bike1.jpg" alt="Nieuwe stadsfiets" loading="lazy">
+          <span class="bike-badge new">Nieuw</span>
+        </div>
+        <div class="bike-info">
+          <div class="bike-category">Stadsfiets</div>
+          <h3>City Comfort</h3>
+          <p>Comfortabele stadsfiets voor dagelijks gebruik. Lage instap, 7 versnellingen, dynamo verlichting, bagagedrager.</p>
+          <div class="bike-footer">
+            <div class="bike-price"><span class="from">Vanaf</span>€249</div>
+            <a href="contact.html" class="btn btn-navy" style="padding:10px 20px;font-size:0.75rem;">Info aanvragen</a>
+          </div>
+        </div>
+      </article>
+
+      <article class="bike-card reveal reveal-delay-2" data-type="used">
+        <div class="bike-img-wrap">
+          <img src="images/bike2.jpg" alt="Tweedehands stadsfiets" loading="lazy">
+          <span class="bike-badge used">Tweedehands</span>
+        </div>
+        <div class="bike-info">
+          <div class="bike-category">Tweedehands</div>
+          <h3>Classic Dutch</h3>
+          <p>Klassieke Nederlandse stadsfiets. Volledig nagekeken, nieuw remmen en banden. Rijklaar.</p>
+          <div class="bike-footer">
+            <div class="bike-price"><span class="from">Vanaf</span>€95</div>
+            <a href="contact.html" class="btn btn-navy" style="padding:10px 20px;font-size:0.75rem;">Info aanvragen</a>
+          </div>
+        </div>
+      </article>
+
+      <article class="bike-card reveal reveal-delay-3" data-type="ebike">
+        <div class="bike-img-wrap">
+          <img src="images/bike3.jpg" alt="Elektrische fiets" loading="lazy">
+          <span class="bike-badge ebike">E-Bike</span>
+        </div>
+        <div class="bike-info">
+          <div class="bike-category">Elektrisch</div>
+          <h3>Power City E</h3>
+          <p>Elektrische stadsfiets met krachtige motor. 80 km actieradius, hydraulische remmen, geïntegreerde accu.</p>
+          <div class="bike-footer">
+            <div class="bike-price"><span class="from">Vanaf</span>€799</div>
+            <a href="contact.html" class="btn btn-navy" style="padding:10px 20px;font-size:0.75rem;">Info aanvragen</a>
+          </div>
+        </div>
+      </article>
+
+      <article class="bike-card reveal reveal-delay-1" data-type="used">
+        <div class="bike-img-wrap">
+          <img src="images/interior1.jpg" alt="Tweedehands fiets collectie" loading="lazy">
+          <span class="bike-badge used">Tweedehands</span>
+        </div>
+        <div class="bike-info">
+          <div class="bike-category">Tweedehands</div>
+          <h3>Budget Rider</h3>
+          <p>Betrouwbare tweedehands fiets voor studenten en dagelijks gebruik. Altijd nagekeken.</p>
+          <div class="bike-footer">
+            <div class="bike-price"><span class="from">Vanaf</span>€75</div>
+            <a href="contact.html" class="btn btn-navy" style="padding:10px 20px;font-size:0.75rem;">Info aanvragen</a>
+          </div>
+        </div>
+      </article>
+
+      <article class="bike-card reveal reveal-delay-2" data-type="new">
+        <div class="bike-img-wrap">
+          <img src="images/bike1.jpg" alt="Nieuwe transportfiets" loading="lazy">
+          <span class="bike-badge new">Nieuw</span>
+        </div>
+        <div class="bike-info">
+          <div class="bike-category">Transportfiets</div>
+          <h3>Cargo Classic</h3>
+          <p>Stevige transportfiets met grote bagagedrager. Ideaal voor boodschappen en dagelijks vervoer.</p>
+          <div class="bike-footer">
+            <div class="bike-price"><span class="from">Vanaf</span>€329</div>
+            <a href="contact.html" class="btn btn-navy" style="padding:10px 20px;font-size:0.75rem;">Info aanvragen</a>
+          </div>
+        </div>
+      </article>
+
+      <article class="bike-card reveal reveal-delay-3" data-type="kids">
+        <div class="bike-img-wrap">
+          <img src="images/bike2.jpg" alt="Kinderfiets" loading="lazy">
+          <span class="bike-badge new">Nieuw</span>
+        </div>
+        <div class="bike-info">
+          <div class="bike-category">Kinderfiets</div>
+          <h3>Junior Sport</h3>
+          <p>Lichte kinderfiets in verschillende maten. Veilig, duurzaam en leuk voor kinderen van 6-12 jaar.</p>
+          <div class="bike-footer">
+            <div class="bike-price"><span class="from">Vanaf</span>€149</div>
+            <a href="contact.html" class="btn btn-navy" style="padding:10px 20px;font-size:0.75rem;">Info aanvragen</a>
+          </div>
+        </div>
+      </article>
+
+      <article class="bike-card reveal reveal-delay-1" data-type="used">
+        <div class="bike-img-wrap">
+          <img src="images/interior2.jpg" alt="Tweedehands sportfiets" loading="lazy">
+          <span class="bike-badge used">Tweedehands</span>
+        </div>
+        <div class="bike-info">
+          <div class="bike-category">Tweedehands Sportief</div>
+          <h3>Sporty Commuter</h3>
+          <p>Sportieve tweedehands fiets voor snelle woon-werkverkeer. 21 versnellingen, lichtgewicht frame.</p>
+          <div class="bike-footer">
+            <div class="bike-price"><span class="from">Vanaf</span>€145</div>
+            <a href="contact.html" class="btn btn-navy" style="padding:10px 20px;font-size:0.75rem;">Info aanvragen</a>
+          </div>
+        </div>
+      </article>
+
+      <article class="bike-card reveal reveal-delay-2" data-type="ebike">
+        <div class="bike-img-wrap">
+          <img src="images/bike3.jpg" alt="Tweedehands e-bike" loading="lazy">
+          <span class="bike-badge used">Tweedehands</span>
+        </div>
+        <div class="bike-info">
+          <div class="bike-category">Tweedehands E-Bike</div>
+          <h3>EcoRide Used</h3>
+          <p>Gereviseerde tweedehands e-bike. Accu getest, volledig onderhouden. Rijklaar met garantie.</p>
+          <div class="bike-footer">
+            <div class="bike-price"><span class="from">Vanaf</span>€449</div>
+            <a href="contact.html" class="btn btn-navy" style="padding:10px 20px;font-size:0.75rem;">Info aanvragen</a>
+          </div>
+        </div>
+      </article>
+
+      <article class="bike-card reveal reveal-delay-3" data-type="new">
+        <div class="bike-img-wrap">
+          <img src="images/bike1.jpg" alt="Damesfiets nieuw" loading="lazy">
+          <span class="bike-badge new">Nieuw</span>
+        </div>
+        <div class="bike-info">
+          <div class="bike-category">Damesfiets</div>
+          <h3>Lady Classic</h3>
+          <p>Elegante damesfiets met laag frame. Comfortabel zadel, 3 versnellingen, voordrager en fietsbel.</p>
+          <div class="bike-footer">
+            <div class="bike-price"><span class="from">Vanaf</span>€219</div>
+            <a href="contact.html" class="btn btn-navy" style="padding:10px 20px;font-size:0.75rem;">Info aanvragen</a>
+          </div>
+        </div>
+      </article>
+
+    </div>
+  </div>
+</section>
+
+<!-- INFO BANNER -->
+<section style="padding:clamp(48px,6vw,80px) 0;background:var(--navy);">
+  <div class="container">
+    <div style="display:grid;grid-template-columns:1fr 1fr;gap:60px;align-items:center;" class="reveal">
+      <div>
+        <div class="section-label light">Beschikbaarheid</div>
+        <h2 class="section-title" style="color:white;">Bel voor actuele<br>voorraad</h2>
+        <p style="color:rgba(255,255,255,0.65);font-size:0.95rem;line-height:1.8;margin-top:16px;">
+          Ons aanbod wisselt regelmatig. We hebben altijd meer dan 100 fietsen op voorraad. 
+          Bel ons of kom langs om de actuele selectie te bekijken.
+        </p>
+        <div style="display:flex;gap:16px;margin-top:32px;flex-wrap:wrap;">
+          <a href="tel:+31683288777" class="btn btn-primary">📞 Bel ons nu</a>
+          <a href="contact.html" class="btn btn-secondary">Kom langs</a>
+        </div>
+      </div>
+      <div style="display:grid;grid-template-columns:1fr 1fr;gap:24px;">
+        <div style="background:rgba(255,255,255,0.07);border-radius:12px;padding:32px 24px;text-align:center;border:1px solid rgba(255,255,255,0.08);">
+          <div style="font-family:var(--font-display);font-size:3rem;color:var(--orange);">100+</div>
+          <div style="font-size:0.75rem;font-weight:600;letter-spacing:0.12em;text-transform:uppercase;color:rgba(255,255,255,0.45);margin-top:4px;">Fietsen op voorraad</div>
+        </div>
+        <div style="background:rgba(255,255,255,0.07);border-radius:12px;padding:32px 24px;text-align:center;border:1px solid rgba(255,255,255,0.08);">
+          <div style="font-family:var(--font-display);font-size:3rem;color:var(--green);">€75</div>
+          <div style="font-size:0.75rem;font-weight:600;letter-spacing:0.12em;text-transform:uppercase;color:rgba(255,255,255,0.45);margin-top:4px;">Laagste prijs</div>
+        </div>
+        <div style="background:rgba(255,255,255,0.07);border-radius:12px;padding:32px 24px;text-align:center;border:1px solid rgba(255,255,255,0.08);">
+          <div style="font-family:var(--font-display);font-size:3rem;color:var(--orange);">5★</div>
+          <div style="font-size:0.75rem;font-weight:600;letter-spacing:0.12em;text-transform:uppercase;color:rgba(255,255,255,0.45);margin-top:4px;">Google Reviews</div>
+        </div>
+        <div style="background:rgba(255,255,255,0.07);border-radius:12px;padding:32px 24px;text-align:center;border:1px solid rgba(255,255,255,0.08);">
+          <div style="font-family:var(--font-display);font-size:3rem;color:var(--green);">✓</div>
+          <div style="font-size:0.75rem;font-weight:600;letter-spacing:0.12em;text-transform:uppercase;color:rgba(255,255,255,0.45);margin-top:4px;">Alle fietsen nagekeken</div>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- CTA -->
+<section class="cta-section">
+  <div class="container">
+    <div class="cta-inner reveal">
+      <h2>Jouw fiets<br><span>wacht op je</span></h2>
+      <div class="cta-actions">
+        <a href="tel:+31683288777" class="btn btn-secondary">📞 Bel voor beschikbaarheid</a>
+        <a href="contact.html" class="btn" style="background:white;color:var(--orange);border:2px solid white;padding:16px 36px;font-size:0.9rem;font-weight:600;letter-spacing:0.08em;text-transform:uppercase;border-radius:6px;display:inline-flex;align-items:center;gap:10px;">Kom langs</a>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- FOOTER -->
+<footer class="footer">
+  <div class="container">
+    <div class="footer-grid">
+      <div class="footer-brand">
+        <a href="index.html" class="nav-logo">
+          <div class="nav-logo-icon">D</div>
+          <div class="nav-logo-text"><strong>Dincho Bikes</strong><span>Maastricht</span></div>
+        </a>
+        <p>Jouw betrouwbare fietswinkel in het hart van Maastricht.</p>
+        <div class="footer-social">
+          <a href="#" class="social-link" aria-label="Facebook">f</a>
+          <a href="#" class="social-link" aria-label="Instagram">📷</a>
+          <a href="#" class="social-link" aria-label="WhatsApp">💬</a>
+        </div>
+      </div>
+      <div class="footer-col">
+        <h4>Navigatie</h4>
+        <nav class="footer-links">
+          <a href="index.html">Home</a>
+          <a href="about.html">Over Ons</a>
+          <a href="services.html">Services</a>
+          <a href="bikes.html">Fietsen</a>
+          <a href="repairs.html">Reparaties</a>
+          <a href="contact.html">Contact</a>
+        </nav>
+      </div>
+      <div class="footer-col">
+        <h4>Openingstijden</h4>
+        <div class="hours-table">
+          <div class="hour-row"><span class="day">Maandag</span><span>12:00–18:00</span></div>
+          <div class="hour-row"><span class="day">Dinsdag</span><span>10:00–18:00</span></div>
+          <div class="hour-row"><span class="day">Woensdag</span><span>10:00–18:00</span></div>
+          <div class="hour-row"><span class="day">Donderdag</span><span>10:00–20:00</span></div>
+          <div class="hour-row"><span class="day">Vrijdag</span><span>10:00–18:00</span></div>
+          <div class="hour-row"><span class="day">Zaterdag</span><span>10:00–15:00</span></div>
+          <div class="hour-row"><span class="day">Zondag</span><span class="closed">Gesloten</span></div>
+        </div>
+      </div>
+      <div class="footer-col">
+        <h4>Contact</h4>
+        <div class="footer-contact-info">
+          <div class="contact-item"><span class="contact-icon">📍</span><span>Tongersestraat 12a01<br>6211 LV Maastricht</span></div>
+          <div class="contact-item"><span class="contact-icon">📞</span><a href="tel:+31683288777">+31 68 328 8777</a></div>
+          <div class="contact-item"><span class="contact-icon">✉️</span><a href="mailto:info@fietswinkelmaastricht.nl">info@fietswinkelmaastricht.nl</a></div>
+        </div>
+      </div>
+    </div>
+    <div class="footer-bottom">
+      <p style="color:rgba(255,255,255,0.35);">© 2025 Dincho Bikes. Alle rechten voorbehouden.</p>
+      <span class="footer-btw">BTW: NL856075255B02</span>
+    </div>
+  </div>
+</footer>
+
+<script src="js/script.js"></script>
+</body>
+</html>
